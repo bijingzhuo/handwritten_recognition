@@ -57,6 +57,7 @@ This project demonstrates those contrasts through a unified, interactive system.
 ---
 
 ## 📁 Project Structure
+```txt
 handwritten_recognition/
 │
 ├── gui/
@@ -81,7 +82,7 @@ handwritten_recognition/
 │
 │
 └── README.md
-
+```
 
 
 ---
